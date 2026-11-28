@@ -9,7 +9,7 @@ Runs on SuperBLT (64-bit). Last updated November 2026.
 | Path in `mod_pack.zip` | What it is |
 |---|---|
 | `mod_pack/WSOCK32.dll` | SuperBLT hook DLL. Goes in the game folder, next to `PAYDAY2.exe`. |
-| `mod_pack/mods/` | 34 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
+| `mod_pack/mods/` | 33 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
 
 ## Installation
 
@@ -140,7 +140,6 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 | [Bag Carrying Tilt Removal](https://modworkshop.net/mod/16487) | `Bag Carrying Tilt Removal` | Seven | Removes the camera tilt while carrying a bag. |
 | [No Screen Shake](https://modworkshop.net/mod/22471) | `No Screen Shake` | Sydch | Removes camera shake. |
 | [Low Violence Mode](https://modworkshop.net/mod/14602) | `Low Violence Mode` | Schmuddel | Removes dead bodies and blood decals right away. |
-| speedyxp | `speedxp` | Hejoro | Removes the waiting time on the end screen, so you can continue right away. |
 | Disable Job Heat | `Disable Job Heat` | Javgarag | Turns off job heat, the XP bonus or penalty for how often a heist has been played lately. |
 | [30 FPS Bind](https://modworkshop.net/mod/52691) | `30 FPS Bind` | [6IX] | Keybind that switches the frame cap between 30 and your normal limit. |
 | Downloadable Content | `unlock_all_dlcs` | tsk.xz | Unlocks DLC content on the client. |
