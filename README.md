@@ -2,14 +2,14 @@
 
 My PAYDAY 2 mods folder, packaged so it can be dropped into a fresh install. It covers HUD and lobby information, quality-of-life fixes, and a few mods I wrote myself.
 
-Runs on SuperBLT (64-bit). Last updated November 2026.
+Runs on SuperBLT (64-bit). Last updated December 2026.
 
 ## Contents
 
 | Path in `mod_pack.zip` | What it is |
 |---|---|
 | `mod_pack/WSOCK32.dll` | SuperBLT hook DLL. Goes in the game folder, next to `PAYDAY2.exe`. |
-| `mod_pack/mods/` | 33 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
+| `mod_pack/mods/` | 35 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
 
 ## Installation
 
@@ -110,6 +110,8 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 | [Chat Input Fix](https://github.com/JP-mercier/payday2-chat-input-fix) | Keeps the chat box you are typing in visible: on the end screens it no longer hides behind the payday screen (and then sends your old text with the next message), and during the "is joining" pause you can see what you type. A message you were typing when the screen changes (lobby to heist, heist to end screen) is kept and the chat reopens with it. |
 | [Post Heist Skip](https://github.com/JP-mercier/payday2-post-heist-skip) | One key (Backspace by default) at the end of a heist: skips the XP screen, picks your card, and as host takes everyone back to the lobby once the card drops are rolled. As a client it picks your card when the host moves everyone to the card screen. Press it again to stop waiting for teammates' cards. |
 | [Drop-in Desync Fix](https://github.com/JP-mercier/payday2-drop-in-desync-fix) | Fixes the "desync" where players can't connect to each other when someone joins: a drop-in stuck on the loading screen, or a teammate who never appears for one player. As host, other players need nothing. As a client, it fixes your own connections in lobbies hosted without the mod. Also on [ModWorkshop](https://modworkshop.net/mod/60196). |
+| [Matchmaking Fixes](https://github.com/JP-mercier/payday2-matchmaking-fixes) | Fixes in the lobby search and quickplay. Full lobbies are hidden, and joining one says "lobby full" instead of a failed join. Quickplay searches 200 lobbies instead of 30, only asks for lobbies it can use, prefers heists already running and lobbies you haven't tried, and skips hosts who kicked or banned you (bans are remembered for 30 days). Friend checks reuse a cached friends list instead of fetching it for every lobby. Settings under **Options > Mod Options > Matchmaking Fixes**. |
+| Network Crash Guards | Ignores malformed messages from other players that would crash your game (bad outfits, shotgun pushes, teammate progress), and game settings changes sent by anyone but the host, including BeardLib's fake "Custom Heist Alert" download prompt. Also fixes a few vanilla join and leave problems: refusals the game ignores (game started, lobby full) that left you stuck and unable to join anyone, "Failed joining game" without a reason, the loading screen that never ends when the host introduces a teammate too early, and a few crashes on leaving or after a drop-in. Shows a chat line on your screen when it blocks something and logs to its `logs/guards.log`. |
 
 ### HUD and interface
 
