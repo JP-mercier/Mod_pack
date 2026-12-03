@@ -9,7 +9,7 @@ Runs on SuperBLT (64-bit). Last updated December 2026.
 | Path in `mod_pack.zip` | What it is |
 |---|---|
 | `mod_pack/WSOCK32.dll` | SuperBLT hook DLL. Goes in the game folder, next to `PAYDAY2.exe`. |
-| `mod_pack/mods/` | 36 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
+| `mod_pack/mods/` | 41 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
 
 ## Installation
 
@@ -34,7 +34,7 @@ If the game folder already has a `mods` folder or a `WSOCK32.dll` file, you have
 
 ### 3. Download the pack
 
-At the top of this page, click `mod_pack.zip` in the file list, then click the **Download raw file** button (the down arrow on the right). The file is about 13 MB and lands in your `Downloads` folder.
+At the top of this page, click `mod_pack.zip` in the file list, then click the **Download raw file** button (the down arrow on the right). The file is about 15 MB and lands in your `Downloads` folder.
 
 ### 4. Extract the zip
 
@@ -112,6 +112,9 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 | [Drop-in Desync Fix](https://github.com/JP-mercier/payday2-drop-in-desync-fix) | Fixes the "desync" where players can't connect to each other when someone joins: a drop-in stuck on the loading screen, or a teammate who never appears for one player. As host, other players need nothing. As a client, it fixes your own connections in lobbies hosted without the mod. Also on [ModWorkshop](https://modworkshop.net/mod/60196). |
 | [Matchmaking Fixes](https://github.com/JP-mercier/payday2-matchmaking-fixes) | Fixes in the lobby search and quickplay. Full lobbies are hidden, and joining one says "lobby full" instead of a failed join. Quickplay searches 200 lobbies instead of 30, only asks for lobbies it can use, prefers heists already running and lobbies you haven't tried, and skips hosts who kicked or banned you (bans are remembered for 30 days). Friend checks reuse a cached friends list instead of fetching it for every lobby. Settings under **Options > Mod Options > Matchmaking Fixes**. |
 | [Network Crash Guards](https://github.com/JP-mercier/payday2-network-crash-guards) | Ignores malformed messages from other players that would crash your game (bad outfits, shotgun pushes, teammate progress), and game settings changes sent by anyone but the host, including BeardLib's fake "Custom Heist Alert" download prompt. Also fixes a few vanilla join and leave problems: refusals the game ignores (game started, lobby full) that left you stuck and unable to join anyone, "Failed joining game" without a reason, the loading screen that never ends when the host introduces a teammate too early, and a few crashes on leaving or after a drop-in. Shows a chat line on your screen when it blocks something and logs to its `logs/guards.log`. |
+| [Hidden Modlist Check](https://github.com/JP-mercier/payday2-hidden-modlist-check) | Warns in your chat when a player's mods give them away (BeardLib or other SuperBLT network data, or Steam listing them as modded) but their modlist is empty or leaves BeardLib out. Waits for lists that arrive late and says nothing about players who are losing their connection. Works as host or client, sends nothing. |
+| [Jump Voice Blocker](https://github.com/JP-mercier/payday2-jump-voice-blocker) | Mutes the voice line some players' jump mods make their character say on every jump. It goes by timing (a line right before or after that player's jump) and learns the line after 3 matches. Delete `saves/jump_voice_blocker.json` if a normal callout ever goes missing. |
+| [Stealth Heist Filter](https://github.com/JP-mercier/payday2-stealth-heist-filter) | Hand-checked stealth heist lists. Adds **Real Stealth** and **High Value** buttons to the Contract Broker's Tactic tab, and a **Heist list** filter to the CrimeNet filters (off by default) that fills the server list with lobbies on those heists. Also sorts the server list A-Z by heist and can always show friends' lobbies. |
 
 ### HUD and interface
 
@@ -133,6 +136,7 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 | [Infinamy Multiplayer](https://modworkshop.net/mod/49324) | `Infinamy Multiplayer` | Dyrax | Sends your real infamy rank above the vanilla cap. Players who also have the mod see it; everyone else sees the capped value. |
 | [Chat Commands](https://github.com/JP-mercier/payday2-chat-commands-no-tp) | `ChatCommands (no tp)` | [Helmut](https://steamcommunity.com/id/helmut13) (based on ChildOfSorrow's Chat Commands) | Slash commands in chat: `/pm`, `/kick`, `/ban`, `/restart`, `/terminate`, `/fps`, `/mods`, `/profile`, `/playtime` and more. Type `/help` for the list. Host-only commands check that you are the host. This copy has the `/tp` command removed. |
 | PD2QC: Quickchat Mod | `PD2QC-master` | sl0nderman, fooksie | Quickchat wheel: two key presses send one of 16 chat messages (first key picks the category, second the message), with a hint panel on screen. This copy also works in the lobby, the loadout screen and the end screens, and comes with my messages (ECM order, stealth rules for specific heists). Change them in `loc/en.txt`. |
+| [Inventory Chat & Player States](https://github.com/vojin154/ICAPS) | `ICAPS-main` | Snh20, vojin154 | Lets you use the chat and see the other players' states while you are in the inventory, blackmarket, preplanning, CrimeNet, skills and perk deck screens. |
 
 ### Gameplay and quality of life
 
@@ -143,6 +147,7 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 | [Bag Carrying Tilt Removal](https://modworkshop.net/mod/16487) | `Bag Carrying Tilt Removal` | Seven | Removes the camera tilt while carrying a bag. |
 | [No Screen Shake](https://modworkshop.net/mod/22471) | `No Screen Shake` | Sydch | Removes camera shake. |
 | [Low Violence Mode](https://modworkshop.net/mod/14602) | `Low Violence Mode` | Schmuddel | Removes dead bodies and blood decals right away. |
+| [Any Day Any Heist](https://modworkshop.net/mod/43232) | `Any Day Any Heist` | Hacker_lyx | Start any day of a multi-day heist from the contract screen, and a random heist generator with blacklists. Requires BeardLib. |
 | Disable Job Heat | `Disable Job Heat` | Javgarag | Turns off job heat, the XP bonus or penalty for how often a heist has been played lately. |
 | [30 FPS Bind](https://modworkshop.net/mod/52691) | `30 FPS Bind` | [6IX] | Keybind that switches the frame cap between 30 and your normal limit. |
 | Downloadable Content | `unlock_all_dlcs` | tsk.xz | Unlocks DLC content on the client. |
@@ -166,7 +171,7 @@ Post Heist Skip works without setup: it uses Backspace unless you give it anothe
 
 ## Updating
 
-Mods with an update source (SuperBLT, BeardLib, VanillaHUD Plus, BerserkerQOL, Infamy in Lobby, and the TdlQ mods through Simple Mod Updater) check for updates on launch, and SuperBLT notifies you when one is out. For the others, download from the links above. My mods get updates through their GitHub repos.
+Mods with an update source (SuperBLT, BeardLib, VanillaHUD Plus, BerserkerQOL, Infamy in Lobby, Any Day Any Heist, Inventory Chat & Player States, and the TdlQ mods through Simple Mod Updater) check for updates on launch, and SuperBLT notifies you when one is out. For the others, download from the links above. My mods get updates through their GitHub repos.
 
 ## Notes
 
