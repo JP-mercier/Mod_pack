@@ -156,7 +156,7 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 
 | Mod | Folder | Author | Description |
 |---|---|---|---|
-| DRAW | `(P) draw v4 purple` | hoppip | Keybind that toggles drawing physics hitboxes within 10 m in purple. For looking at collisions and hitboxes. |
+| DRAW | `(P) draw v4 purple` | hoppip | Keybind that toggles drawing physics hitboxes within 10 m in purple. For looking at collisions and hitboxes. [HVT (Heist Visualization Tools)](https://modworkshop.net/mod/59444) by stw__smoke has a similar hitbox overlay, along with other tools. |
 
 ## Keybinds
 
