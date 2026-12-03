@@ -148,7 +148,7 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 | [No Screen Shake](https://modworkshop.net/mod/22471) | `No Screen Shake` | Sydch | Removes camera shake. |
 | [Low Violence Mode](https://modworkshop.net/mod/14602) | `Low Violence Mode` | Schmuddel | Removes dead bodies and blood decals right away. |
 | [Any Day Any Heist](https://modworkshop.net/mod/43232) | `Any Day Any Heist` | Hacker_lyx | Start any day of a multi-day heist from the contract screen, and a random heist generator with blacklists. Requires BeardLib. |
-| Disable Job Heat | `Disable Job Heat` | Javgarag | Turns off job heat, the XP bonus or penalty for how often a heist has been played lately. |
+| [Disable Job Heat](https://github.com/JP-mercier/payday2-disable-job-heat) | `Disable Job Heat` | Javgarag (small patch by me) | Turns off job heat, the XP bonus or penalty for how often a heist has been played lately. No longer on ModWorkshop, so I keep a copy on GitHub. |
 | [30 FPS Bind](https://modworkshop.net/mod/52691) | `30 FPS Bind` | [6IX] | Keybind that switches the frame cap between 30 and your normal limit. |
 | Downloadable Content | `unlock_all_dlcs` | tsk.xz | Unlocks DLC content on the client. |
 
