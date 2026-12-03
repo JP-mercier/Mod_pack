@@ -9,7 +9,7 @@ Runs on SuperBLT (64-bit). Last updated December 2026.
 | Path in `mod_pack.zip` | What it is |
 |---|---|
 | `mod_pack/WSOCK32.dll` | SuperBLT hook DLL. Goes in the game folder, next to `PAYDAY2.exe`. |
-| `mod_pack/mods/` | 35 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
+| `mod_pack/mods/` | 36 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
 
 ## Installation
 
@@ -132,6 +132,7 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 | [Infamy in Lobby](https://modworkshop.net/mod/41881) | `Infamy in Lobby` | Shane | Opens the infamy menu while in a lobby, so you can go infamous without leaving. |
 | [Infinamy Multiplayer](https://modworkshop.net/mod/49324) | `Infinamy Multiplayer` | Dyrax | Sends your real infamy rank above the vanilla cap. Players who also have the mod see it; everyone else sees the capped value. |
 | [Chat Commands](https://github.com/JP-mercier/payday2-chat-commands-no-tp) | `ChatCommands (no tp)` | [Helmut](https://steamcommunity.com/id/helmut13) (based on ChildOfSorrow's Chat Commands) | Slash commands in chat: `/pm`, `/kick`, `/ban`, `/restart`, `/terminate`, `/fps`, `/mods`, `/profile`, `/playtime` and more. Type `/help` for the list. Host-only commands check that you are the host. This copy has the `/tp` command removed. |
+| PD2QC: Quickchat Mod | `PD2QC-master` | sl0nderman, fooksie | Quickchat wheel: two key presses send one of 16 chat messages (first key picks the category, second the message), with a hint panel on screen. This copy also works in the lobby, the loadout screen and the end screens, and comes with my messages (ECM order, stealth rules for specific heists). Change them in `loc/en.txt`. |
 
 ### Gameplay and quality of life
 
@@ -159,6 +160,7 @@ These mods do nothing until a key is assigned under **Options > Mod Keybinds**:
 - ECM Rush Announcer: arm/disarm the announcer for the current heist
 - 30 FPS Bind: switch the FPS cap
 - DRAW: switch hitbox drawing
+- PD2QC: the four quickchat keys (left, up, right, down). I use 3, 4, 5 and 6.
 
 Post Heist Skip works without setup: it uses Backspace unless you give it another key there.
 
