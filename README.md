@@ -9,7 +9,7 @@ Runs on SuperBLT (64-bit). Last updated December 2026.
 | Path in `mod_pack.zip` | What it is |
 |---|---|
 | `mod_pack/WSOCK32.dll` | SuperBLT hook DLL. Goes in the game folder, next to `PAYDAY2.exe`. |
-| `mod_pack/mods/` | 41 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
+| `mod_pack/mods/` | 42 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
 
 ## Installation
 
@@ -114,6 +114,7 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 | [Network Crash Guards](https://github.com/JP-mercier/payday2-network-crash-guards) | Blocks messages from other players that would crash your game (bad outfits, shotgun pushes, teammate progress) and heist changes sent by anyone but the host, including BeardLib's fake "Custom Heist Alert" download prompt. Also fixes the loading screen that never ends when the host introduces a teammate too early, and a few crashes on leaving or after a drop-in. Shows a chat line on your screen when it blocks something and logs to its `logs/guards.log`. |
 | [Hidden Modlist Check](https://github.com/JP-mercier/payday2-hidden-modlist-check) | Warns in your chat when a player's mods give them away (BeardLib or other SuperBLT network data, or Steam listing them as modded) but their modlist is empty or leaves BeardLib out. Waits for lists that arrive late and says nothing about players who are losing their connection. Works as host or client, sends nothing. |
 | [Jump Voice Blocker](https://github.com/JP-mercier/payday2-jump-voice-blocker) | Mutes the voice line some players' jump mods make their character say on every jump. It goes by timing (a line right before or after that player's jump) and learns the line after 3 matches. Delete `saves/jump_voice_blocker.json` if a normal callout ever goes missing. |
+| [Radial Vocalizer Blocker](https://github.com/JP-mercier/payday2-radial-vocalizer-blocker) | Mutes the alarms, Bain lines, cop/civilian/goat sounds and music that other players spam with the Radial Menu Vocalizer mod. Their normal heister callouts still play. Local only, sends nothing; blocked sounds are logged to its `logs/blocked.log`. |
 | [Stealth Heist Filter](https://github.com/JP-mercier/payday2-stealth-heist-filter) | Hand-checked stealth heist lists. Adds **Real Stealth** and **High Value** buttons to the Contract Broker's Tactic tab, and a **Heist list** filter to the CrimeNet filters (off by default) that fills the server list with lobbies on those heists. Also sorts the server list A-Z by heist and can always show friends' lobbies. |
 
 ### HUD and interface
