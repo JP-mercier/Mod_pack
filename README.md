@@ -9,7 +9,7 @@ Runs on SuperBLT (64-bit). Last updated December 2026.
 | Path in `mod_pack.zip` | What it is |
 |---|---|
 | `mod_pack/WSOCK32.dll` | SuperBLT hook DLL. Goes in the game folder, next to `PAYDAY2.exe`. |
-| `mod_pack/mods/` | 42 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
+| `mod_pack/mods/` | 43 mod folders plus `mods/saves/` (my settings for the mods below). Goes in the game folder. |
 
 ## Installation
 
@@ -127,6 +127,7 @@ Written or maintained by me. The source is on GitHub where linked; only Drop-in 
 | [Endscreen XP List](https://modworkshop.net/mod/42283) | `Endscreen XP List` | zReko | Keeps every XP bonus line visible on the end screen instead of replacing them one after another. |
 | [Drag and Drop Inventory](https://pd2mods.z77.fr/drag_and_drop_inventory.html) | `Drag and Drop Inventory` | TdlQ | Rearrange masks and weapons in the inventory by dragging them. |
 | [Peer mod list highlighter](https://modworkshop.net/mod/39250) | `Peer mod list highlighter` | irbizzelus | Highlights chosen mods in other players' mod lists and on the Crime.net lobby screen. Add mods to the list in `lua/base.lua`. |
+| [CJK Font Support](https://modworkshop.net/mod/60609) | `CJK Font Support` | akowalski22 | Shows Chinese, Japanese and Korean text (player names, chat) while the game is in English, using the game's own fonts. |
 
 ### Lobby and multiplayer
 
@@ -172,7 +173,7 @@ Post Heist Skip works without setup: it uses Backspace unless you give it anothe
 
 ## Updating
 
-Mods with an update source (SuperBLT, BeardLib, VanillaHUD Plus, BerserkerQOL, Infamy in Lobby, Any Day Any Heist, Inventory Chat & Player States, and the TdlQ mods through Simple Mod Updater) check for updates on launch, and SuperBLT notifies you when one is out. For the others, download from the links above. My mods get updates through their GitHub repos.
+Mods with an update source (SuperBLT, BeardLib, VanillaHUD Plus, BerserkerQOL, Infamy in Lobby, Any Day Any Heist, Inventory Chat & Player States, CJK Font Support, and the TdlQ mods through Simple Mod Updater) check for updates on launch, and SuperBLT notifies you when one is out. For the others, download from the links above. My mods get updates through their GitHub repos.
 
 ## Notes
 
